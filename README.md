@@ -1,4 +1,4 @@
-﻿# libraries needed
+# libraries needed
 
 ## standard libraries included in python
 
@@ -24,12 +24,12 @@ to make it work mode it out the /dist directory
 
 linux / mac
 ````angular2html
-mv dist/program.exe .
+mv dist/program.exe
 
 ````
 
 windows
 ````angular2html
-move dist\program.exe .
+move dist\program.exe
 
 ````
